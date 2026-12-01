@@ -1,7 +1,7 @@
 {
   "versionCode": 26111803,
   "versionName": "2.1118.3",
-  "apkUrl": "https://jileme-1499142858.cos.ap-nanjing.myqcloud.com/releases/lexis-2.1118.3.bin",
+  "apkUrl": "https://lexis-cilin.app.workbuddy.host/Lexis-Cilin-2.1118.3-release.apk",
   "notes": "更新检查改用更稳定的通道，以后更新更及时",
   "sha256": "3312f1099009f76d829e2bd686b09862814fcaeb6ecc564791db7be0da7f4657",
   "force": false
