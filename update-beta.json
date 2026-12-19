@@ -1,8 +1,8 @@
 {
-  "versionCode": 26111803,
-  "versionName": "2.1118.3",
-  "apkUrl": "https://lexis-cilin.app.workbuddy.host/Lexis-Cilin-2.1118.3-release.apk",
-  "notes": "更新检查改用更稳定的通道，以后更新更及时",
-  "sha256": "3312f1099009f76d829e2bd686b09862814fcaeb6ecc564791db7be0da7f4657",
+  "versionCode": 26111804,
+  "versionName": "2.1118.4",
+  "apkUrl": "https://lexis-cilin.app.workbuddy.host/Lexis-Cilin-2.1118.4-release.apk",
+  "notes": "修复翻看过的卡片重复计数、收藏夹可按语言筛选",
+  "sha256": "f7748bc0e6eb399d1d9ab2644709724d2b76d49b54fad601a23ebf68fbff2b2a",
   "force": false
 }
