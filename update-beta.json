@@ -1,7 +1,7 @@
 {
   "versionCode": 26111804,
   "versionName": "2.1118.4",
-  "apkUrl": "https://lexis-cilin.app.workbuddy.host/Lexis-Cilin-2.1118.4-release.apk",
+  "apkUrl": "https://github.com/junshanisright/jilemedanci/releases/download/v2.1118.4/Lexis-Cilin-2.1118.4-release.apk",
   "notes": "修复翻看过的卡片重复计数、收藏夹可按语言筛选",
   "sha256": "f7748bc0e6eb399d1d9ab2644709724d2b76d49b54fad601a23ebf68fbff2b2a",
   "force": false
