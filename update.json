@@ -1,8 +1,8 @@
 {
-  "versionCode": 26111804,
-  "versionName": "2.1118.4",
-  "apkUrl": "https://github.com/junshanisright/jilemedanci/releases/download/v2.1118.4/Lexis-Cilin-2.1118.4-release.apk",
-  "notes": "修复翻看过的卡片重复计数、收藏夹可按语言筛选",
-  "sha256": "f7748bc0e6eb399d1d9ab2644709724d2b76d49b54fad601a23ebf68fbff2b2a",
+  "versionCode": 26111805,
+  "versionName": "2.1118.5",
+  "apkUrl": "https://github.com/junshanisright/jilemedanci/releases/download/v2.1118.5/Lexis-Cilin-2.1118.5-release.apk",
+  "notes": "法语词典补录 327 个高频自反动词（se lever、se coucher、s'habiller、s'appeler 等），含音标、释义、短语、例句与词源，词典检索更完整。",
+  "sha256": "2f5135dbeecfe374bbcc58d872c63bb8699f6c71e0284f56e24dd503578b2c7e",
   "force": false
 }
